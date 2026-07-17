@@ -27,10 +27,3 @@ convites/
 # OS
 .DS_Store
 Thumbs.db
-
-# NOT FINISHED
-# Generator scripts (not uploading yet)
-generate_from_supabase.py
-utils.py
-supabase2pw.py
-main.py
