@@ -1,0 +1,36 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Output
+convites/
+*.pdf
+*.ics
+*.png
+!templates/images/*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NOT FINISHED
+# Generator scripts (not uploading yet)
+generate_from_supabase.py
+utils.py
+supabase2pw.py
+main.py
