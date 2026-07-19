@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Convite de Casamento</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Cinzel+Decorative&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css?family=Cinzel&display=swap" rel="stylesheet" />
+
+  <!-- CSS dinâmico (inserido pelo Python) -->
+  <link href="{{ css_path }}" rel="stylesheet" />
+  <!-- <link href="/templates/css/main.css" rel="stylesheet" /> -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"
+    integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+</head>
+
+<body>
+  <div id="content" class="content">
+    <div class="invitation  invitation-background">
+      <!-- Logo -->
+      <div class="logo-section">
+        <div class="logo">
+          <img src="{{ logo_path }}" alt="">
+        </div>
+      </div>
+
+      <!-- Nomes dos noivos -->
+      <div class="header-section">
+        <div class="header-divider"></div>
+        <div class="header-names">
+          <span class="bride-name">Cindy</span>
+          <span class="ampersand">&</span>
+          <span class="groom-name">Fausto</span>
+        </div>
+      </div>
+
+      <!-- Versículo -->
+      <div class="verse-section">
+        <div class="verse-divider"></div>
+        <div class="verse">
+          <span class="verse-text">
+            "Assim, eles já não são dois, mas sim uma só carne.
+            Portanto, o que Deus uniu, ninguém separa"
+          </span>
+          <span class="verse-reference">Mateus 19:6</span>
+        </div>
+      </div>
+
+      <!-- Pais -->
+      <div class="parents-section">
+        <div class="parents-divider"></div>
+        <span class="parents-intro">Com a Benção de Deus e seus pais</span>
+        <div class="parents-names">
+          <div class="parents-bride">
+            <span class="parent-name">Jean-Jacques Kongo &<br>Francine d. Kumenda <span class="parent-note">(em
+                memória)</span></span>
+          </div>
+          <div class="parents-groom">
+            <span class="parent-name">Jorge A. Fernandes Aguiar &<br>Suzete L. Fragoso Aguiar</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Convidado -->
+      <div class="guest-section">
+        <div class="guest-divider"></div>
+        <span class="guest-intro">Têm a honra de convidar</span>
+        <span class="guest-name">{{ nome_convidado }}</span>
+        <span class="guest-note">Para celebrar este dia único</span>
+      </div>
+
+      <!-- Data -->
+      <div class="date-section">
+        <span class="wedding-date">18 de Outubro de 2025</span>
+      </div>
+
+      <!-- QR Code -->
+      <div class="qr-section">
+        <div class="qr-divider"></div>
+        <img src="{{ qr_path }}" alt="QR Code" class="qr-code" />
+        <span class="qr-text">Código de Acesso: <br>{{ codigo_acesso }}</span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="cronograma invitation-background">
+      <div class="schedule-section">
+        <div class="logo">
+          <img src="{{ logo_path }}" alt="Logo do Casamento" />
+        </div>
+
+        <div class="schedule-header">
+          <div class="schedule-title">o nosso dia</div>
+          <div class="schedule-subtitle">Cronograma do Dia</div>
+
+          <div class="schedule-date">
+            <p class="date">18 de Outubro de 2025</p>
+            <!-- <a href="{{ calendar_link }}" target="_blank"> -->
+            <a>
+              <img src="{{ calendar_icon_path }}" alt="Salvar no Calendário">
+            </a>
+            <a class="save-date" href="https://casamento-cindy-fausto.netlify.app/casamento_cindy_fausto.ics" download>
+              Salvar no Calendário (Offline)
+            </a>
+
+          </div>
+        </div>
+
+        <div class="info-wrapper">
+          <div class="schedule-locations">
+            <p class="schedule-note">Clique em cada ícone para saber a localização</p>
+            <div class="location">
+              <a href="https://www.google.com/maps/place/Igreja+Metodista+Unida+John+Wesley/..."
+                target="_blank">
+                <img src="{{ church_icon_path }}" alt="Igreja Icon">
+              </a>
+              <p class="location-name">Igreja Metodista Unida<br><span>John Wesley</span></p>
+            </div>
+            <div class="location">
+              <a href="https://www.google.com/maps/place/Sal%C3%A3o+de+Festas+Pingo+Douro/..."
+                target="_blank">
+                <img src="{{ party_icon_path }}" alt="Salão de Festas Icon">
+              </a>
+
+              <div class="location-name">Salão de Festas<br><span>Pingo D’Ouro</span></div>
+            </div>
+          </div>
+          <div class="schedule-events">
+            <div class="event">
+              <span class="event-time">Cerimónia Civil | 10:30</span>
+              <span class="event-location">Salão de Festas Pingo D’Ouro</span>
+            </div>
+            <div class="event">
+              <span class="event-time">Religioso | 16:00</span>
+              <span class="event-location">Igreja Metodista Unida - John Wesley</span>
+            </div>
+            <div class="event">
+              <span class="event-time">Recepção | 19:30</span>
+              <span class="event-location">Salão de Festas Pingo D’Ouro</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="footer">
+        <span class="footer-text">Agradecemos a sua presença neste dia tão especial!</span>
+      </div>
+
+    </div>
+  </div>
+
+
+</body>
+
+</html>
