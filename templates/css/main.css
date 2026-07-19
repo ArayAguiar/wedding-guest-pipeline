@@ -1,0 +1,419 @@
+/* ==========================
+   Reset / Base
+========================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-size: 14px;
+  font-family: 'Cinzel', serif;
+}
+
+button{
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer; 
+  display: hidden; 
+
+}
+
+.content {
+  
+  border: 1px solid rgba(17, 17, 17, 0.2);
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 686px;
+  max-width: 686px;
+  height: 987px;
+  overflow: hidden;
+}
+
+/* ==========================
+   Convite Base
+========================== */
+.invitation {
+  /* existing styles */
+  width: 100%;
+  height: 100%;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  overflow: hidden;
+}
+
+
+.invitation-background {
+  background: url("../images/invite-background.png") no-repeat center center;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+
+/* ==========================
+   Logo
+========================== */
+.logo-section .logo {
+  display: flex;
+  justify-content: center;
+  width: 101px;
+  height: 117px;
+background: url("../images/CF_Logo_convite.svg") no-repeat center/cover;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+/* ==========================
+   Cabeçalho (nomes)
+========================== */
+.header-section {
+  text-align: center;
+  margin-bottom: 14px;
+  position: relative;
+}
+
+.header-section .header-divider {
+  width: 100%;
+  height: 24px;
+  margin-bottom: 10px;
+}
+
+.header-names {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  font-size: 42px;
+  padding-left: 10px;
+}
+
+.bride-name,
+.groom-name {
+  font-family: 'Cinzel Decorative', serif;
+}
+
+.ampersand {
+  font-family: 'Cinzel', serif;
+  opacity: 0.6;
+}
+
+/* ==========================
+   Versículo
+========================== */
+.verse-section {
+  text-align: center;
+  margin-bottom: 20px;
+  max-width: 520px;
+}
+
+.verse-divider {
+  width: 100%;
+  height: 4px;
+  margin-bottom: 12px;
+}
+
+.verse-text {
+  display: block;
+  font-size: 12px;
+  margin: 24px 0 12px 0;
+}
+
+.verse-reference {
+  font-size: 10px;
+  opacity: 0.8;
+  display: block;
+}
+
+/* ==========================
+   Pais
+========================== */
+.parents-section {
+  text-align: center;
+  margin-bottom: 8px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.parents-divider {
+  width: 100%;
+  height: 24px;
+  margin-bottom: 12px;
+}
+
+.parents-intro {
+  font-size: 12px;
+  display: block;
+  margin-bottom: 24px;
+}
+
+.parents-names {
+  display: flex;
+  justify-content: space-between;
+}
+
+.parents-bride,
+.parents-groom {
+  font-size: 12px;
+  letter-spacing: 10%;
+  text-align: left;
+}
+
+.parent-note {
+  font-size: 10px;
+  display: inline-block;
+  margin-top: 4px;
+  opacity: 0.8;
+}
+
+/* ==========================
+   Convidado
+========================== */
+.guest-section {
+  text-align: center;
+  margin: 8px 0;
+}
+
+.guest-divider {
+  width: 100%;
+  height: 32px;
+  margin-bottom: 12px;
+}
+
+.guest-intro {
+  font-size: 12px;
+  display: block;
+  opacity: 0.8;
+}
+
+.guest-name {
+  font-family: 'Cinzel', serif;
+  font-size: 24px;
+  display: block;
+  margin: 16px 0;
+}
+
+.guest-note {
+  font-size: 12px;
+  display: block;
+  opacity: 0.8;
+}
+
+/* ==========================
+   Data
+========================== */
+.date-section {
+  margin: 10px 0;
+  text-align: center;
+}
+
+.wedding-date {
+  font-family: 'Cinzel', serif;
+  font-size: 16px;
+  display: block;
+  padding: 10px;
+}
+
+/* ==========================
+   QR Code
+========================== */
+.qr-section {
+  text-align: center;
+  margin-top: auto;
+  padding-bottom: 30px;
+}
+
+.qr-divider {
+  width: 100%;
+  height: 6px;
+}
+
+.qr-code {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+}
+
+.qr-text {
+  font-size: 12px;
+  display: block;
+  margin-bottom: 32px;
+  opacity: 0.8;
+  max-width: 150px;
+}
+
+
+
+.cronograma {
+  width: 100%;
+  height: 100%;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.title {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+
+.schedule-section {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px;
+  text-align: center;
+  font-family: 'Cinzel', serif;
+  align-items: center;
+  justify-content: center;
+}
+
+.schedule-header {
+  margin: 24px 0;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.schedule-title {
+  font-size: 36px;
+  font-family: 'Cinzel Decorative', serif;
+  margin-bottom: 24 px;
+  font-weight: 400;
+  padding: 8px 10px;
+  letter-spacing: 2%;
+}
+
+.schedule-subtitle {
+  font-size: 14px;
+  display: flex;
+  opacity: 0.8;
+  margin: 8px 0;
+  padding: 2px 20px;
+  width: fit-content;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.schedule-date {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  margin: 24px 0
+}
+
+.save-date {
+  font-size: 10px;
+  text-decoration: none;
+  color: #111;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+.schedule-note {
+  font-size: 14px;
+  opacity: 0.7;
+  padding: 10px 12px;
+}
+
+.info-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 32px;
+  text-align: left;
+
+}
+
+.schedule-locations {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: start;
+  align-items: start;
+  max-width: 280px;
+  width: auto;
+  border-right: 0.2px solid rgba(0, 0, 0, 0.2);
+}
+
+.location{
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  gap: 10px;
+  padding: 10px 12px;
+
+}
+
+.location a img {
+  width: 32px;
+  height: 32px;
+}
+
+.location-name {
+  font-size: 10px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+.location-name span {
+  font-weight: 600;
+}
+
+.schedule-events {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: start;
+  max-width: 280px;
+}
+
+.event {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+  padding: 10px 12px;
+  width: 280px;
+}
+
+.event-time {
+  font-weight: bold;
+}
+
+.event-time span {
+  font-family: "Cinzel", serif;
+}
+
+.event-location {
+  font-family: 'Cinzel Decorative', serif;
+  opacity: 0.8;
+}
+
+
+.footer{
+  text-align: center;
+  margin-bottom: 52px;
+  padding-bottom: 10px;
+}

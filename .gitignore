@@ -15,8 +15,6 @@ venv/
 convites/
 *.pdf
 *.ics
-*.png
-!templates/images/*.png
 
 # IDE
 .vscode/
