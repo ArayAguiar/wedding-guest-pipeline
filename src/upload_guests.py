@@ -54,18 +54,27 @@ def get_existing_guests_from_supabase() -> set:
     return existing_names
 
 
+def get_existing_codes_from_supabase() -> set:
+    """Fetch all existing access codes from Supabase so new codes never collide,
+    even across separate script runs/batches."""
+    response = supabase.table("guests").select("codigo_acesso").execute()
+    if not response.data:
+        return set()
+    return {item["codigo_acesso"] for item in response.data if item.get("codigo_acesso")}
+
+
 def process_csv():
     """Read Notion CSV, filter, and prepare for Supabase upload."""
-    existing_codes = set()
+    existing_names_supabase = get_existing_guests_from_supabase()
+    existing_codes = get_existing_codes_from_supabase()  # seed with real DB codes
     seen_names = set()
     local_duplicates = []
     supabase_duplicates = []
     added_count = 0
     guests_to_upload = []
 
-    existing_names_supabase = get_existing_guests_from_supabase()
-
-    with INPUT_CSV.open(newline="", encoding="utf-8") as infile,          OUTPUT_CSV.open("w", newline="", encoding="utf-8") as outfile:
+    with INPUT_CSV.open(newline="", encoding="utf-8") as infile, \
+         OUTPUT_CSV.open("w", newline="", encoding="utf-8") as outfile:
 
         reader = csv.DictReader(infile)
 
@@ -112,7 +121,7 @@ def process_csv():
                 "mesa": None,
                 "codigo_acesso": generate_unique_code(existing_codes),
                 "check_in": False,
-                "staff_id": None,          # Assigned at check-in by staff
+                "staff_id": None,
                 "event_id": EVENT_ID,
                 "host": host
             }
